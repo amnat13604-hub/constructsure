@@ -1,0 +1,12 @@
+﻿{
+  "name": "ConstructSure",
+  "short_name": "ConstructSure",
+  "description": "Unified construction platform PWA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f1",
+  "theme_color": "#17231d",
+  "orientation": "portrait-primary",
+  "icons": []
+}

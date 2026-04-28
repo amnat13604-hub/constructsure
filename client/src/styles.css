@@ -1,0 +1,100 @@
+﻿:root {
+  color: #17201a;
+  background: #f4f6f1;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; }
+
+.login-shell {
+  align-items: center;
+  display: flex;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+.login-panel, .panel, .stat-card {
+  background: #fff;
+  border: 1px solid #dce3da;
+  border-radius: 12px;
+  box-shadow: 0 18px 44px rgba(30, 45, 32, 0.08);
+}
+
+.login-panel {
+  display: grid;
+  gap: 28px;
+  margin: 0 auto;
+  max-width: 780px;
+  padding: 28px;
+  width: 100%;
+}
+
+.brand { align-items: center; display: flex; gap: 12px; }
+.brand strong { display: block; font-size: 19px; }
+.brand span, .topbar span, .hero-panel span, .page-panel span, .stat-card span { color: #68746b; font-size: 13px; }
+
+.login-copy span { color: #1e6a51; font-size: 13px; font-weight: 800; text-transform: uppercase; }
+.login-copy h1 { font-size: clamp(38px, 11vw, 64px); letter-spacing: 0; margin: 8px 0; }
+.login-copy p { color: #5f6c64; line-height: 1.65; margin: 0; max-width: 620px; }
+
+.role-grid { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.role-grid button {
+  align-items: center;
+  background: #f8faf7;
+  border: 1px solid #dce3da;
+  border-radius: 10px;
+  color: #17201a;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  min-height: 58px;
+  padding: 0 14px;
+  text-align: left;
+}
+.role-grid button:hover { border-color: #4f876c; }
+
+.app-shell { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+.sidebar { background: #18231d; color: #eef6ed; display: flex; flex-direction: column; gap: 22px; padding: 22px 16px; }
+.sidebar .brand span, .sidebar button { color: #c5d2c6; }
+.role-badge { align-items: center; background: #26362d; border: 1px solid #425448; border-radius: 10px; display: flex; gap: 8px; min-height: 42px; padding: 0 12px; }
+nav { display: grid; gap: 8px; }
+nav button, .logout { align-items: center; background: transparent; border: 1px solid transparent; border-radius: 10px; cursor: pointer; display: flex; gap: 10px; min-height: 42px; padding: 0 12px; text-align: left; }
+nav button.active, nav button:hover, .logout:hover { background: #26362d; border-color: #425448; color: #fff; }
+.logout { margin-top: auto; }
+
+.workspace { display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: 26px; }
+.topbar { align-items: center; display: flex; justify-content: space-between; gap: 16px; }
+.topbar h1 { font-size: clamp(30px, 7vw, 48px); letter-spacing: 0; margin: 0; }
+.install-note { align-items: center; background: #fff; border: 1px solid #dce3da; border-radius: 10px; display: flex; gap: 8px; min-height: 42px; padding: 0 13px; white-space: nowrap; }
+.content-stack { display: grid; gap: 18px; }
+.hero-panel { background: #18231d; border-radius: 12px; color: #eef6ed; padding: 24px; }
+.hero-panel span { color: #9ed0b8; font-weight: 800; }
+.hero-panel h2 { font-size: clamp(28px, 7vw, 46px); letter-spacing: 0; margin: 8px 0; }
+.hero-panel p { color: #d8e2d8; line-height: 1.6; margin: 0; max-width: 740px; }
+.stats-grid { display: grid; gap: 14px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.stat-card { padding: 20px; }
+.stat-card strong { display: block; font-size: 36px; margin-top: 6px; }
+.panel-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.panel { padding: 20px; }
+.panel h3, .page-panel h2 { margin: 10px 0 8px; }
+.panel p { color: #5f6c64; line-height: 1.6; margin: 0; }
+
+@media (max-width: 860px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .workspace { padding: 18px; }
+  .topbar { align-items: flex-start; flex-direction: column; }
+  .install-note { width: 100%; }
+}
+
+@media (max-width: 680px) {
+  .login-shell { align-items: stretch; padding: 10px; }
+  .login-panel { padding: 20px; }
+  .role-grid, .stats-grid, .panel-grid { grid-template-columns: 1fr; }
+  .sidebar { padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+  .workspace { padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+}
